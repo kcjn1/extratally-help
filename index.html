@@ -27,6 +27,15 @@
 <details><summary>Check the amount to review</summary>
 <p>Compare tickets and billing through the same date, before retainage. A signature on a work ticket can confirm the work while the price is still pending. On approved tickets, ExtraTally adds up the amounts missing from billing. Overages on one ticket never cancel a gap on another.</p>
 <p>For example, a $480 approved ticket with $300 billed adds $180 to the review. A billing line is not proof of payment. Confirm partial billing, approvals and dates with your records.</p></details>
+<details><summary>Import a spreadsheet with Pro</summary>
+<p>In your own project, open <strong>Records</strong> and tap <strong>Import spreadsheet</strong>. Choose Tickets or Billing. Paste rows from a spreadsheet or select a UTF-8 CSV file. Preview the changes, check any flagged rows and confirm the import.</p>
+<p>Try this ticket in an empty project. Use <code>approved</code> when the amount is confirmed. Use <code>signed</code> for a signature alone and leave the approval date empty.</p>
+<pre><code>Ticket ID,Description,Amount,Status,Work date,Approval date
+A18,Hallway repaint,480.00,approved,2026-12-07,2026-12-09</code></pre>
+<p>Now import the corresponding billing line under <strong>Billing</strong>.</p>
+<pre><code>Ticket ID,Amount,Bill date,Reference
+A18,300.00,2026-12-11,PA-04</code></pre>
+<p>With the cutoff set to December 11, 2026, the app shows $180 unbilled. Use a distinct reference for each separate bill of the same amount on the same day. The limit per import is 2,000 rows and 2 MiB.</p></details>
 <details><summary>Fix a mismatch</summary>
 <p>Check the project, cutoff date and exact ticket number first. Repeated billing lines can represent partial bills. Review suggested matches and duplicate warnings before accepting an import. If several tickets share one change order, allocate the billing to ticket numbers in your source records first.</p></details>
 <details><summary>Protect your records</summary>

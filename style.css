@@ -28,6 +28,10 @@ details{border-top:1px solid var(--edge)}
 details:last-of-type{border-bottom:1px solid var(--edge)}
 article p,details p{color:var(--muted);margin:0 0 1em;text-wrap:pretty}
 article h2{margin-bottom:10px}
+.layout>div{min-width:0}
+code{font:500 .84rem ui-monospace,SFMono-Regular,Consolas,monospace}
+pre{margin:0 0 1.15em;border:1px solid var(--edge);background:#fff;border-radius:10px;padding:12px;max-width:100%;overflow-x:auto;line-height:1.55;-webkit-user-select:all;user-select:all}
+pre code{font-size:.79rem;line-height:inherit}
 article+article{margin-top:30px}
 aside{background:var(--green);color:white;padding:25px;border-radius:20px;position:sticky;top:20px;overflow-wrap:anywhere}
 aside h2{margin:13px 0 10px;font-size:1.22rem}

@@ -27,6 +27,15 @@
 <details><summary>Kwota do sprawdzenia</summary>
 <p>Porównaj karty i pozycje rozliczeń na ten sam dzień, przed potrąceniem kaucji gwarancyjnej. Podpis na karcie może potwierdzać wykonanie robót, gdy cena nadal czeka na akceptację. ExtraTally sumuje brakujące kwoty dla zatwierdzonych kart. Nadwyżka na jednej karcie nie pomniejsza różnicy na innej.</p>
 <p>Przykładowo przy zatwierdzonej karcie na 480 USD i rozliczeniu 300 USD do sprawdzenia pozostaje 180 USD. Pozycja na fakturze nie potwierdza wpływu pieniędzy. Sprawdź harmonogram częściowego rozliczenia, akceptację i daty.</p></details>
+<details><summary>Jak zaimportować arkusz w Pro</summary>
+<p>We własnym projekcie otwórz <strong>Rejestr</strong> i wybierz <strong>Importuj arkusz</strong>. Wskaż Karty albo Rozliczenia. Wklej wiersze z arkusza lub wybierz plik CSV w kodowaniu UTF-8. Sprawdź podgląd, popraw oznaczone wiersze i potwierdź import.</p>
+<p>W pustym projekcie wypróbuj poniższy przykład karty. Użyj <code>approved</code> przy zatwierdzonej kwocie. Przy samym podpisie wpisz <code>signed</code> i pozostaw datę zatwierdzenia pustą.</p>
+<pre><code>Ticket ID,Description,Amount,Status,Work date,Approval date
+A18,Malowanie korytarza,480.00,approved,2026-12-07,2026-12-09</code></pre>
+<p>Następnie w sekcji <strong>Rozliczenia</strong> zaimportuj odpowiadającą karcie pozycję.</p>
+<pre><code>Ticket ID,Amount,Bill date,Reference
+A18,300.00,2026-12-11,PA-04</code></pre>
+<p>Przy dacie granicznej 11 grudnia 2026 r. zobaczysz 180 USD do rozliczenia. Jeśli tego samego dnia rozliczasz kilka identycznych kwot, każdej nadaj osobny numer referencyjny. Jednorazowo można zaimportować do 2000 wierszy i 2 MiB danych.</p></details>
 <details><summary>Co zrobić przy rozbieżności</summary>
 <p>Sprawdź projekt, datę graniczną i dokładny numer karty. Kilka wpisów rozliczeniowych może oznaczać rozliczenia częściowe. Przed importem przejrzyj dopasowania i ostrzeżenia o duplikatach. Jeżeli jedno zlecenie zmiany obejmuje kilka kart, najpierw podziel rozliczenie według numerów kart w danych źródłowych.</p></details>
 <details><summary>Ochrona danych</summary>
